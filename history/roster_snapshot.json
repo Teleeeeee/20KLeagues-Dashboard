@@ -1,7 +1,7 @@
 {
   "clan_name": "20,000 Leagues",
   "clan_tag": "#2VJ2LPY8",
-  "fetched_at": "2026-12-20T02:12:43.436169+00:00",
+  "fetched_at": "2026-12-20T08:38:49.174741+00:00",
   "members": [
     {
       "tag": "#PVGRP8QVY",
@@ -83,7 +83,7 @@
       "clanRank": 2,
       "previousClanRank": 1,
       "donations": 1478,
-      "donationsReceived": 2324,
+      "donationsReceived": 2386,
       "playerHouse": {
         "elements": [
           {
@@ -134,7 +134,7 @@
       "trophies": 686,
       "builderBaseTrophies": 2739,
       "clanRank": 3,
-      "previousClanRank": 4,
+      "previousClanRank": 3,
       "donations": 2066,
       "donationsReceived": 147,
       "playerHouse": {
@@ -187,7 +187,7 @@
       "trophies": 581,
       "builderBaseTrophies": 4016,
       "clanRank": 4,
-      "previousClanRank": 3,
+      "previousClanRank": 4,
       "donations": 2573,
       "donationsReceived": 0,
       "playerHouse": {
@@ -237,7 +237,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 335,
+      "trophies": 387,
       "builderBaseTrophies": 3627,
       "clanRank": 5,
       "previousClanRank": 5,
@@ -348,7 +348,7 @@
       "clanRank": 7,
       "previousClanRank": 7,
       "donations": 486,
-      "donationsReceived": 625,
+      "donationsReceived": 681,
       "playerHouse": {
         "elements": [
           {
@@ -608,8 +608,8 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 448,
-      "builderBaseTrophies": 3004,
+      "trophies": 631,
+      "builderBaseTrophies": 3025,
       "clanRank": 12,
       "previousClanRank": 12,
       "donations": 281,
@@ -664,8 +664,8 @@
       "trophies": 381,
       "builderBaseTrophies": 2430,
       "clanRank": 13,
-      "previousClanRank": 14,
-      "donations": 1380,
+      "previousClanRank": 13,
+      "donations": 1428,
       "donationsReceived": 706,
       "playerHouse": {
         "elements": [
@@ -717,9 +717,9 @@
       "trophies": 379,
       "builderBaseTrophies": 3516,
       "clanRank": 14,
-      "previousClanRank": 13,
-      "donations": 175,
-      "donationsReceived": 2584,
+      "previousClanRank": 14,
+      "donations": 293,
+      "donationsReceived": 2637,
       "playerHouse": {
         "elements": [
           {
@@ -873,12 +873,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 438,
+      "trophies": 485,
       "builderBaseTrophies": 3336,
       "clanRank": 17,
       "previousClanRank": 17,
-      "donations": 509,
-      "donationsReceived": 2014,
+      "donations": 514,
+      "donationsReceived": 2097,
       "playerHouse": {
         "elements": [
           {
@@ -1354,7 +1354,7 @@
       "builderBaseTrophies": 3980,
       "clanRank": 26,
       "previousClanRank": 26,
-      "donations": 780,
+      "donations": 810,
       "donationsReceived": 190,
       "playerHouse": {
         "elements": [
@@ -1403,7 +1403,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/JLqVXdNkAGjD_yqMRDgu9KK-hDrulNPjsKU4EugHqX8.png"
         }
       },
-      "trophies": 174,
+      "trophies": 186,
       "builderBaseTrophies": 2375,
       "clanRank": 27,
       "previousClanRank": 27,
@@ -1619,7 +1619,7 @@
       "builderBaseTrophies": 3198,
       "clanRank": 31,
       "previousClanRank": 31,
-      "donations": 341,
+      "donations": 394,
       "donationsReceived": 327,
       "playerHouse": {
         "elements": [
@@ -1721,7 +1721,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/GeLamlTvRYNnZp5lEW64pyaORN30rCdrxTjU7oJoTN8.png"
         }
       },
-      "trophies": 460,
+      "trophies": 487,
       "builderBaseTrophies": 2968,
       "clanRank": 33,
       "previousClanRank": 33,
@@ -1965,6 +1965,59 @@
       }
     },
     {
+      "tag": "#GUGC9RGP",
+      "name": "FELI",
+      "role": "member",
+      "townHallLevel": 12,
+      "expLevel": 124,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000010,
+        "name": "Wizard League 10",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
+        }
+      },
+      "trophies": 335,
+      "builderBaseTrophies": 1663,
+      "clanRank": 38,
+      "previousClanRank": 38,
+      "donations": 0,
+      "donationsReceived": 0,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000002
+          },
+          {
+            "type": "walls",
+            "id": 82000049
+          },
+          {
+            "type": "roof",
+            "id": 82000010
+          },
+          {
+            "type": "decoration",
+            "id": 82000061
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000016,
+        "name": "Copper League IV"
+      }
+    },
+    {
       "tag": "#QV0RQJ88",
       "name": "⚡️GaboRudy⚡️",
       "role": "member",
@@ -1988,7 +2041,7 @@
       },
       "trophies": 260,
       "builderBaseTrophies": 1843,
-      "clanRank": 38,
+      "clanRank": 39,
       "previousClanRank": 39,
       "donations": 0,
       "donationsReceived": 0,
@@ -2018,59 +2071,6 @@
       }
     },
     {
-      "tag": "#GUGC9RGP",
-      "name": "FELI",
-      "role": "member",
-      "townHallLevel": 12,
-      "expLevel": 124,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000010,
-        "name": "Wizard League 10",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/3kJYaYpDwKF8AEkwRLkm-947_t2mAhpEQcZJYulPPIA.png"
-        }
-      },
-      "trophies": 255,
-      "builderBaseTrophies": 1463,
-      "clanRank": 39,
-      "previousClanRank": 38,
-      "donations": 0,
-      "donationsReceived": 0,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000002
-          },
-          {
-            "type": "walls",
-            "id": 82000049
-          },
-          {
-            "type": "roof",
-            "id": 82000010
-          },
-          {
-            "type": "decoration",
-            "id": 82000061
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000014,
-        "name": "Stone League I"
-      }
-    },
-    {
       "tag": "#R9PGLLLLU",
       "name": "Nilopienses",
       "role": "member",
@@ -2093,7 +2093,7 @@
         }
       },
       "trophies": 315,
-      "builderBaseTrophies": 2324,
+      "builderBaseTrophies": 2345,
       "clanRank": 40,
       "previousClanRank": 40,
       "donations": 5,
