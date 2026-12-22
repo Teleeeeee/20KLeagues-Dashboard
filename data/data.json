@@ -3405,33 +3405,33 @@
       "estrellas_guerra": null
     },
     {
-      "tag": "#2G9JQU88L",
-      "nick": "Gabriel :D",
+      "tag": "#Q2Q2CCGLR",
+      "nick": "Drake23",
       "th": 18,
       "rol": "admin",
       "rango": 7,
       "estrellas_guerra": null
     },
     {
-      "tag": "#G88220L02",
-      "nick": "chema",
-      "th": 17,
-      "rol": "admin",
-      "rango": 8,
-      "estrellas_guerra": null
-    },
-    {
-      "tag": "#Q2Q2CCGLR",
-      "nick": "Drake23",
+      "tag": "#2G9JQU88L",
+      "nick": "Gabriel :D",
       "th": 18,
       "rol": "admin",
-      "rango": 9,
+      "rango": 8,
       "estrellas_guerra": null
     },
     {
       "tag": "#QRLUQR9RU",
       "nick": "liaos",
       "th": 18,
+      "rol": "admin",
+      "rango": 9,
+      "estrellas_guerra": null
+    },
+    {
+      "tag": "#G88220L02",
+      "nick": "chema",
+      "th": 17,
       "rol": "admin",
       "rango": 10,
       "estrellas_guerra": null
@@ -3485,11 +3485,19 @@
       "estrellas_guerra": null
     },
     {
+      "tag": "#8RP8J0PY9",
+      "nick": "ARMANDIUXER",
+      "th": 16,
+      "rol": "admin",
+      "rango": 17,
+      "estrellas_guerra": null
+    },
+    {
       "tag": "#2LQRVJJ2",
       "nick": "-actiived-",
       "th": 17,
       "rol": "admin",
-      "rango": 17,
+      "rango": 18,
       "estrellas_guerra": null
     },
     {
@@ -3497,14 +3505,6 @@
       "nick": "kamal",
       "th": 18,
       "rol": "member",
-      "rango": 18,
-      "estrellas_guerra": null
-    },
-    {
-      "tag": "#8RP8J0PY9",
-      "nick": "ARMANDIUXER",
-      "th": 16,
-      "rol": "admin",
       "rango": 19,
       "estrellas_guerra": null
     },
@@ -4222,7 +4222,7 @@
   "meta": {
     "clanTag": "#2VJ2LPY8",
     "clanName": "20,000 Leagues",
-    "lastUpdated": "2026-12-22 15:40 UTC",
+    "lastUpdated": "2026-12-22 21:17 UTC",
     "historyStart": "2026-09-22",
     "source": "Clash of Clans API (oficial) vía cocproxy.royaleapi.dev"
   }
