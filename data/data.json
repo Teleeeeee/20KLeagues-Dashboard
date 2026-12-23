@@ -3413,17 +3413,17 @@
       "estrellas_guerra": null
     },
     {
-      "tag": "#Q2Q2CCGLR",
-      "nick": "Drake23",
-      "th": 19,
+      "tag": "#2G9JQU88L",
+      "nick": "Gabriel :D",
+      "th": 18,
       "rol": "admin",
       "rango": 8,
       "estrellas_guerra": null
     },
     {
-      "tag": "#2G9JQU88L",
-      "nick": "Gabriel :D",
-      "th": 18,
+      "tag": "#Q2Q2CCGLR",
+      "nick": "Drake23",
+      "th": 19,
       "rol": "admin",
       "rango": 9,
       "estrellas_guerra": null
@@ -4222,7 +4222,7 @@
   "meta": {
     "clanTag": "#2VJ2LPY8",
     "clanName": "20,000 Leagues",
-    "lastUpdated": "2026-12-23 08:31 UTC",
+    "lastUpdated": "2026-12-23 16:24 UTC",
     "historyStart": "2026-09-22",
     "source": "Clash of Clans API (oficial) vía cocproxy.royaleapi.dev"
   }
