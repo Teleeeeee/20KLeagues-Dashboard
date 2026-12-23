@@ -183,19 +183,19 @@
     {
       "player": "⚡Rudy⚡",
       "tag": "#P2V9RRPJY",
-      "th": 17,
+      "th": 18,
       "atq1m": 26,
       "prom1m": 2.6538,
       "p3_1m": 0.6923,
       "pfaltas1m": 0,
-      "score1m": 88.3503,
+      "score1m": 87.7582,
       "atq2m": 42,
       "prom2m": 2.6667,
       "p3_2m": 0.7381,
       "pfaltas2m": 0,
-      "score2m": 89.4967,
+      "score2m": 88.9141,
       "tendencia": null,
-      "score_final": 88.7516,
+      "score_final": 88.1627,
       "confianza": "Alta",
       "rank": 10,
       "rol": "Titular fijo"
@@ -877,7 +877,7 @@
     {
       "rank": 10,
       "player": "⚡Rudy⚡",
-      "score_final": 88.7516,
+      "score_final": 88.1627,
       "tendencia": null,
       "prom1m": 2.6538,
       "p3_1m": 0.6923
@@ -924,7 +924,7 @@
     }
   ],
   "indicadores": {
-    "Score promedio Top 15": 90.2437,
+    "Score promedio Top 15": 90.2044,
     "Promedio estrellas 1 mes Top 15": 2.7054,
     "Triple rate 1 mes Top 15": 0.7652,
     "Ataques perdidos 1 mes Top 15": 0,
@@ -1226,7 +1226,7 @@
       "tag": "#P2V9RRPJY",
       "name": "⚡Rudy⚡",
       "date_last_war": null,
-      "avg_th": 17,
+      "avg_th": 18,
       "atq_count": 26,
       "atq_avg_th_target": 18.12,
       "atq_avg_stars": 2.6538,
@@ -2428,7 +2428,7 @@
       "tag": "#P2V9RRPJY",
       "name": "⚡Rudy⚡",
       "date_last_war": null,
-      "avg_th": 17,
+      "avg_th": 18,
       "atq_count": 42,
       "atq_avg_th_target": 17.83,
       "atq_avg_stars": 2.6667,
@@ -3391,7 +3391,7 @@
     {
       "tag": "#P2V9RRPJY",
       "nick": "⚡Rudy⚡",
-      "th": 17,
+      "th": 18,
       "rol": "admin",
       "rango": 5,
       "estrellas_guerra": null
@@ -3405,25 +3405,25 @@
       "estrellas_guerra": null
     },
     {
+      "tag": "#Q2Q2CCGLR",
+      "nick": "Drake23",
+      "th": 19,
+      "rol": "admin",
+      "rango": 7,
+      "estrellas_guerra": null
+    },
+    {
       "tag": "#G88220L02",
       "nick": "chema",
       "th": 17,
       "rol": "admin",
-      "rango": 7,
+      "rango": 8,
       "estrellas_guerra": null
     },
     {
       "tag": "#2G9JQU88L",
       "nick": "Gabriel :D",
       "th": 18,
-      "rol": "admin",
-      "rango": 8,
-      "estrellas_guerra": null
-    },
-    {
-      "tag": "#Q2Q2CCGLR",
-      "nick": "Drake23",
-      "th": 19,
       "rol": "admin",
       "rango": 9,
       "estrellas_guerra": null
@@ -4222,7 +4222,7 @@
   "meta": {
     "clanTag": "#2VJ2LPY8",
     "clanName": "20,000 Leagues",
-    "lastUpdated": "2026-12-23 16:24 UTC",
+    "lastUpdated": "2026-12-23 21:27 UTC",
     "historyStart": "2026-09-22",
     "source": "Clash of Clans API (oficial) vía cocproxy.royaleapi.dev"
   }
