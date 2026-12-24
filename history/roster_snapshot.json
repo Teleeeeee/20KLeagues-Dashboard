@@ -1,7 +1,7 @@
 {
   "clan_name": "20,000 Leagues",
   "clan_tag": "#2VJ2LPY8",
-  "fetched_at": "2026-12-24T01:46:26.999573+00:00",
+  "fetched_at": "2026-12-24T08:30:51.793760+00:00",
   "members": [
     {
       "tag": "#8VPQY29Y0",
@@ -25,7 +25,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/2fQPjjBJCXzHdYY8Eul4DQUBB232Bhiw5KPv6TOLMgQ.png"
         }
       },
-      "trophies": 109,
+      "trophies": 127,
       "builderBaseTrophies": 3170,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -78,11 +78,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/BvEu_UE53UzADvTRiU9AdyOrlvb1RqvBmMau_uX6xm0.png"
         }
       },
-      "trophies": 553,
+      "trophies": 566,
       "builderBaseTrophies": 2739,
       "clanRank": 2,
       "previousClanRank": 2,
-      "donations": 2702,
+      "donations": 2759,
       "donationsReceived": 1264,
       "playerHouse": {
         "elements": [
@@ -131,7 +131,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 126,
+      "trophies": 407,
       "builderBaseTrophies": 4016,
       "clanRank": 3,
       "previousClanRank": 3,
@@ -163,6 +163,59 @@
       }
     },
     {
+      "tag": "#P2V9RRPJY",
+      "name": "⚡Rudy⚡",
+      "role": "admin",
+      "townHallLevel": 18,
+      "expLevel": 203,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000033,
+        "name": "Electro League 33",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+        }
+      },
+      "trophies": 244,
+      "builderBaseTrophies": 3663,
+      "clanRank": 4,
+      "previousClanRank": 5,
+      "donations": 2208,
+      "donationsReceived": 1431,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000002
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000023
+          },
+          {
+            "type": "decoration",
+            "id": 82000060
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000028,
+        "name": "Steel League I"
+      }
+    },
+    {
       "tag": "#PVGRP8QVY",
       "name": "JhosselXD",
       "role": "admin",
@@ -186,7 +239,7 @@
       },
       "trophies": 73,
       "builderBaseTrophies": 4267,
-      "clanRank": 4,
+      "clanRank": 5,
       "previousClanRank": 4,
       "donations": 1003,
       "donationsReceived": 0,
@@ -213,59 +266,6 @@
       "builderBaseLeague": {
         "id": 44000031,
         "name": "Titanium League I"
-      }
-    },
-    {
-      "tag": "#P2V9RRPJY",
-      "name": "⚡Rudy⚡",
-      "role": "admin",
-      "townHallLevel": 18,
-      "expLevel": 203,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000033,
-        "name": "Electro League 33",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
-        }
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 3627,
-      "clanRank": 5,
-      "previousClanRank": 5,
-      "donations": 2048,
-      "donationsReceived": 1316,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000002
-          },
-          {
-            "type": "walls",
-            "id": 82000052
-          },
-          {
-            "type": "roof",
-            "id": 82000023
-          },
-          {
-            "type": "decoration",
-            "id": 82000060
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000028,
-        "name": "Steel League I"
       }
     },
     {
@@ -343,11 +343,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 374,
+      "trophies": 414,
       "builderBaseTrophies": 2502,
       "clanRank": 7,
       "previousClanRank": 8,
-      "donations": 1400,
+      "donations": 1472,
       "donationsReceived": 413,
       "playerHouse": {
         "elements": [
@@ -400,8 +400,8 @@
       "builderBaseTrophies": 2612,
       "clanRank": 8,
       "previousClanRank": 7,
-      "donations": 1084,
-      "donationsReceived": 1196,
+      "donations": 1218,
+      "donationsReceived": 1253,
       "playerHouse": {
         "elements": [
           {
@@ -449,11 +449,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 184,
+      "trophies": 192,
       "builderBaseTrophies": 3145,
       "clanRank": 9,
       "previousClanRank": 9,
-      "donations": 2356,
+      "donations": 2357,
       "donationsReceived": 117,
       "playerHouse": {
         "elements": [
@@ -665,7 +665,7 @@
       "builderBaseTrophies": 2430,
       "clanRank": 13,
       "previousClanRank": 13,
-      "donations": 1449,
+      "donations": 1469,
       "donationsReceived": 706,
       "playerHouse": {
         "elements": [
@@ -768,11 +768,11 @@
         }
       },
       "trophies": 324,
-      "builderBaseTrophies": 3620,
+      "builderBaseTrophies": 3667,
       "clanRank": 15,
       "previousClanRank": 15,
       "donations": 409,
-      "donationsReceived": 3868,
+      "donationsReceived": 4027,
       "playerHouse": {
         "elements": [
           {
@@ -930,7 +930,7 @@
       "builderBaseTrophies": 3481,
       "clanRank": 18,
       "previousClanRank": 18,
-      "donations": 1203,
+      "donations": 1225,
       "donationsReceived": 1545,
       "playerHouse": {
         "elements": [
@@ -980,7 +980,7 @@
         }
       },
       "trophies": 78,
-      "builderBaseTrophies": 3740,
+      "builderBaseTrophies": 3791,
       "clanRank": 19,
       "previousClanRank": 19,
       "donations": 277,
@@ -1117,59 +1117,6 @@
       }
     },
     {
-      "tag": "#GULY89LRR",
-      "name": "REXIN",
-      "role": "member",
-      "townHallLevel": 16,
-      "expLevel": 162,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000027,
-        "name": "Titan League 27",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
-        }
-      },
-      "trophies": 40,
-      "builderBaseTrophies": 1586,
-      "clanRank": 22,
-      "previousClanRank": 22,
-      "donations": 255,
-      "donationsReceived": 553,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000139
-          },
-          {
-            "type": "walls",
-            "id": 82000128
-          },
-          {
-            "type": "roof",
-            "id": 82000126
-          },
-          {
-            "type": "decoration",
-            "id": 82000066
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000015,
-        "name": "Copper League V"
-      }
-    },
-    {
       "tag": "#GRGGJ8L92",
       "name": "Gauss",
       "role": "member",
@@ -1191,9 +1138,9 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 37,
+      "trophies": 109,
       "builderBaseTrophies": 2327,
-      "clanRank": 23,
+      "clanRank": 22,
       "previousClanRank": 23,
       "donations": 373,
       "donationsReceived": 1113,
@@ -1220,6 +1167,59 @@
       "builderBaseLeague": {
         "id": 44000021,
         "name": "Brass League II"
+      }
+    },
+    {
+      "tag": "#GULY89LRR",
+      "name": "REXIN",
+      "role": "member",
+      "townHallLevel": 16,
+      "expLevel": 162,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000027,
+        "name": "Titan League 27",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
+        }
+      },
+      "trophies": 48,
+      "builderBaseTrophies": 1586,
+      "clanRank": 23,
+      "previousClanRank": 22,
+      "donations": 255,
+      "donationsReceived": 553,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000139
+          },
+          {
+            "type": "walls",
+            "id": 82000128
+          },
+          {
+            "type": "roof",
+            "id": 82000126
+          },
+          {
+            "type": "decoration",
+            "id": 82000066
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000015,
+        "name": "Copper League V"
       }
     },
     {
@@ -1301,7 +1301,7 @@
       "builderBaseTrophies": 3261,
       "clanRank": 25,
       "previousClanRank": 25,
-      "donations": 628,
+      "donations": 659,
       "donationsReceived": 868,
       "playerHouse": {
         "elements": [
@@ -1620,7 +1620,7 @@
       "clanRank": 31,
       "previousClanRank": 31,
       "donations": 601,
-      "donationsReceived": 438,
+      "donationsReceived": 521,
       "playerHouse": {
         "elements": [
           {
@@ -1726,7 +1726,7 @@
       "clanRank": 33,
       "previousClanRank": 33,
       "donations": 579,
-      "donationsReceived": 549,
+      "donationsReceived": 632,
       "playerHouse": {
         "elements": [
           {
@@ -2074,7 +2074,7 @@
       "tag": "#R9PGLLLLU",
       "name": "Nilopienses",
       "role": "member",
-      "townHallLevel": 10,
+      "townHallLevel": 11,
       "expLevel": 72,
       "league": {
         "id": 29000000,
