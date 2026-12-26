@@ -1,7 +1,7 @@
 {
   "clan_name": "20,000 Leagues",
   "clan_tag": "#2VJ2LPY8",
-  "fetched_at": "2026-12-26T19:36:27.515454+00:00",
+  "fetched_at": "2026-12-26T23:28:10.656575+00:00",
   "members": [
     {
       "tag": "#8VPQY29Y0",
@@ -79,7 +79,7 @@
         }
       },
       "trophies": 579,
-      "builderBaseTrophies": 2739,
+      "builderBaseTrophies": 2593,
       "clanRank": 2,
       "previousClanRank": 2,
       "donations": 2814,
@@ -105,8 +105,8 @@
         ]
       },
       "builderBaseLeague": {
-        "id": 44000023,
-        "name": "Iron League III"
+        "id": 44000022,
+        "name": "Brass League I"
       }
     },
     {
