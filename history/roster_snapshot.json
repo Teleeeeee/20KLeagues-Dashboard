@@ -1,7 +1,7 @@
 {
   "clan_name": "20,000 Leagues",
   "clan_tag": "#2VJ2LPY8",
-  "fetched_at": "2026-12-27T02:46:35.320620+00:00",
+  "fetched_at": "2026-12-27T09:57:00.290866+00:00",
   "members": [
     {
       "tag": "#8VPQY29Y0",
@@ -237,7 +237,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
         }
       },
-      "trophies": 152,
+      "trophies": 221,
       "builderBaseTrophies": 4267,
       "clanRank": 5,
       "previousClanRank": 5,
@@ -661,7 +661,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 508,
+      "trophies": 518,
       "builderBaseTrophies": 3025,
       "clanRank": 13,
       "previousClanRank": 13,
@@ -825,7 +825,7 @@
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 494,
-      "donationsReceived": 4292,
+      "donationsReceived": 4343,
       "playerHouse": {
         "elements": [
           {
@@ -873,12 +873,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 232,
+      "trophies": 244,
       "builderBaseTrophies": 3402,
       "clanRank": 17,
       "previousClanRank": 17,
       "donations": 712,
-      "donationsReceived": 3222,
+      "donationsReceived": 3272,
       "playerHouse": {
         "elements": [
           {
@@ -926,11 +926,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/DIMeRH3N4lrNObA3zAmk_eUin8nvNeLR89qYznnA--s.png"
         }
       },
-      "trophies": 112,
+      "trophies": 234,
       "builderBaseTrophies": 3574,
       "clanRank": 18,
       "previousClanRank": 18,
-      "donations": 1313,
+      "donations": 1363,
       "donationsReceived": 1751,
       "playerHouse": {
         "elements": [
@@ -1350,7 +1350,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/yIfqSgrhiYRcuMbAPCoeCj1FTmfylCLxnrAljEZc8K0.png"
         }
       },
-      "trophies": 384,
+      "trophies": 409,
       "builderBaseTrophies": 2948,
       "clanRank": 26,
       "previousClanRank": 26,
@@ -1403,7 +1403,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png"
         }
       },
-      "trophies": 608,
+      "trophies": 628,
       "builderBaseTrophies": 2375,
       "clanRank": 27,
       "previousClanRank": 27,
@@ -1616,10 +1616,10 @@
         }
       },
       "trophies": 389,
-      "builderBaseTrophies": 3180,
+      "builderBaseTrophies": 3042,
       "clanRank": 31,
       "previousClanRank": 31,
-      "donations": 637,
+      "donations": 638,
       "donationsReceived": 554,
       "playerHouse": {
         "elements": [
@@ -1725,7 +1725,7 @@
       "builderBaseTrophies": 2968,
       "clanRank": 33,
       "previousClanRank": 33,
-      "donations": 579,
+      "donations": 629,
       "donationsReceived": 1041,
       "playerHouse": {
         "elements": [
@@ -1863,7 +1863,7 @@
       "name": "blackwarrior",
       "role": "member",
       "townHallLevel": 14,
-      "expLevel": 165,
+      "expLevel": 166,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1881,7 +1881,7 @@
         }
       },
       "trophies": 21,
-      "builderBaseTrophies": 2883,
+      "builderBaseTrophies": 2969,
       "clanRank": 36,
       "previousClanRank": 36,
       "donations": 0,
@@ -2075,7 +2075,7 @@
       "name": "Nilopienses",
       "role": "member",
       "townHallLevel": 11,
-      "expLevel": 72,
+      "expLevel": 73,
       "league": {
         "id": 29000000,
         "name": "Unranked",
