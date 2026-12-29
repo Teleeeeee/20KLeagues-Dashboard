@@ -3365,16 +3365,16 @@
       "estrellas_guerra": null
     },
     {
-      "tag": "#P2V9RRPJY",
-      "nick": "⚡Rudy⚡",
+      "tag": "#PPQ0PQVY",
+      "nick": "LF DASH",
       "th": 18,
       "rol": "admin",
       "rango": 2,
       "estrellas_guerra": null
     },
     {
-      "tag": "#PPQ0PQVY",
-      "nick": "LF DASH",
+      "tag": "#P2V9RRPJY",
+      "nick": "⚡Rudy⚡",
       "th": 18,
       "rol": "admin",
       "rango": 3,
@@ -3605,18 +3605,18 @@
       "estrellas_guerra": null
     },
     {
-      "tag": "#829LU2P28",
-      "nick": "Amaterasu",
-      "th": 16,
-      "rol": "coLeader",
-      "rango": 32,
-      "estrellas_guerra": null
-    },
-    {
       "tag": "#9RGQPYUJP",
       "nick": "Ezequiel",
       "th": 15,
       "rol": "admin",
+      "rango": 32,
+      "estrellas_guerra": null
+    },
+    {
+      "tag": "#829LU2P28",
+      "nick": "Amaterasu",
+      "th": 16,
+      "rol": "coLeader",
       "rango": 33,
       "estrellas_guerra": null
     },
@@ -4222,7 +4222,7 @@
   "meta": {
     "clanTag": "#2VJ2LPY8",
     "clanName": "20,000 Leagues",
-    "lastUpdated": "2026-12-29 03:31 UTC",
+    "lastUpdated": "2026-12-29 12:08 UTC",
     "historyStart": "2026-09-22",
     "source": "Clash of Clans API (oficial) vía cocproxy.royaleapi.dev"
   }
