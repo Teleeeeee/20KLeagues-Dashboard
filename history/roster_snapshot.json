@@ -1,7 +1,7 @@
 {
   "clan_name": "20,000 Leagues",
   "clan_tag": "#2VJ2LPY8",
-  "fetched_at": "2026-12-30T22:23:05.392532+00:00",
+  "fetched_at": "2026-12-31T02:57:00.862320+00:00",
   "members": [
     {
       "tag": "#8VPQY29Y0",
@@ -25,7 +25,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/2fQPjjBJCXzHdYY8Eul4DQUBB232Bhiw5KPv6TOLMgQ.png"
         }
       },
-      "trophies": 65,
+      "trophies": 73,
       "builderBaseTrophies": 3170,
       "clanRank": 1,
       "previousClanRank": 1,
@@ -112,7 +112,7 @@
     {
       "tag": "#QYGRGCYVL",
       "name": "Nilodudes",
-      "role": "admin",
+      "role": "coLeader",
       "townHallLevel": 19,
       "expLevel": 227,
       "league": {
@@ -135,7 +135,7 @@
       "builderBaseTrophies": 2593,
       "clanRank": 3,
       "previousClanRank": 3,
-      "donations": 383,
+      "donations": 385,
       "donationsReceived": 260,
       "playerHouse": {
         "elements": [
@@ -189,7 +189,7 @@
       "clanRank": 4,
       "previousClanRank": 4,
       "donations": 188,
-      "donationsReceived": 226,
+      "donationsReceived": 228,
       "playerHouse": {
         "elements": [
           {
@@ -294,7 +294,7 @@
       "builderBaseTrophies": 2612,
       "clanRank": 6,
       "previousClanRank": 6,
-      "donations": 492,
+      "donations": 547,
       "donationsReceived": 111,
       "playerHouse": {
         "elements": [
@@ -347,7 +347,7 @@
       "builderBaseTrophies": 3145,
       "clanRank": 7,
       "previousClanRank": 7,
-      "donations": 53,
+      "donations": 171,
       "donationsReceived": 59,
       "playerHouse": {
         "elements": [
@@ -661,7 +661,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/qVORiRguZ-xMq8L0g7rE1-rZuiA-lKlI8VKuMndRy4w.png"
         }
       },
-      "trophies": 101,
+      "trophies": 181,
       "builderBaseTrophies": 3093,
       "clanRank": 13,
       "previousClanRank": 13,
@@ -714,12 +714,12 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
         }
       },
-      "trophies": 162,
+      "trophies": 243,
       "builderBaseTrophies": 2430,
       "clanRank": 14,
       "previousClanRank": 14,
-      "donations": 126,
-      "donationsReceived": 0,
+      "donations": 179,
+      "donationsReceived": 118,
       "playerHouse": {
         "elements": [
           {
@@ -825,7 +825,7 @@
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 2,
-      "donationsReceived": 737,
+      "donationsReceived": 790,
       "playerHouse": {
         "elements": [
           {
@@ -1086,7 +1086,7 @@
         }
       },
       "trophies": 0,
-      "builderBaseTrophies": 3791,
+      "builderBaseTrophies": 3777,
       "clanRank": 21,
       "previousClanRank": 21,
       "donations": 0,
@@ -1138,7 +1138,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 171,
+      "trophies": 195,
       "builderBaseTrophies": 3980,
       "clanRank": 22,
       "previousClanRank": 22,
@@ -1355,7 +1355,7 @@
       "clanRank": 26,
       "previousClanRank": 26,
       "donations": 83,
-      "donationsReceived": 290,
+      "donationsReceived": 345,
       "playerHouse": {
         "elements": [
           {
@@ -1403,7 +1403,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/JLqVXdNkAGjD_yqMRDgu9KK-hDrulNPjsKU4EugHqX8.png"
         }
       },
-      "trophies": 369,
+      "trophies": 385,
       "builderBaseTrophies": 2668,
       "clanRank": 27,
       "previousClanRank": 27,
@@ -1702,7 +1702,7 @@
     {
       "tag": "#829LU2P28",
       "name": "Amaterasu",
-      "role": "coLeader",
+      "role": "admin",
       "townHallLevel": 16,
       "expLevel": 185,
       "league": {
@@ -2039,7 +2039,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/XazuJHG2wjBq39KEA4g4hh1nKJQwVO0fRoVDPHvWwAY.png"
         }
       },
-      "trophies": 68,
+      "trophies": 151,
       "builderBaseTrophies": 1843,
       "clanRank": 39,
       "previousClanRank": 39,
