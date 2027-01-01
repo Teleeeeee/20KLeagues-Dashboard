@@ -1,7 +1,7 @@
 {
   "clan_name": "20,000 Leagues",
   "clan_tag": "#2VJ2LPY8",
-  "fetched_at": "2026-12-31T18:30:54.038345+00:00",
+  "fetched_at": "2027-01-01T00:07:39.000783+00:00",
   "members": [
     {
       "tag": "#8VPQY29Y0",
@@ -57,6 +57,59 @@
       }
     },
     {
+      "tag": "#P2V9RRPJY",
+      "name": "⚡Rudy⚡",
+      "role": "admin",
+      "townHallLevel": 18,
+      "expLevel": 204,
+      "league": {
+        "id": 29000000,
+        "name": "Unranked",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
+          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
+        }
+      },
+      "leagueTier": {
+        "id": 105000033,
+        "name": "Electro League 33",
+        "iconUrls": {
+          "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
+          "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
+        }
+      },
+      "trophies": 720,
+      "builderBaseTrophies": 3595,
+      "clanRank": 2,
+      "previousClanRank": 4,
+      "donations": 246,
+      "donationsReceived": 228,
+      "playerHouse": {
+        "elements": [
+          {
+            "type": "ground",
+            "id": 82000002
+          },
+          {
+            "type": "walls",
+            "id": 82000052
+          },
+          {
+            "type": "roof",
+            "id": 82000023
+          },
+          {
+            "type": "decoration",
+            "id": 82000060
+          }
+        ]
+      },
+      "builderBaseLeague": {
+        "id": 44000027,
+        "name": "Steel League II"
+      }
+    },
+    {
       "tag": "#PPQ0PQVY",
       "name": "LF DASH",
       "role": "admin",
@@ -80,7 +133,7 @@
       },
       "trophies": 340,
       "builderBaseTrophies": 4007,
-      "clanRank": 2,
+      "clanRank": 3,
       "previousClanRank": 2,
       "donations": 170,
       "donationsReceived": 0,
@@ -133,7 +186,7 @@
       },
       "trophies": 28,
       "builderBaseTrophies": 2593,
-      "clanRank": 3,
+      "clanRank": 4,
       "previousClanRank": 3,
       "donations": 496,
       "donationsReceived": 260,
@@ -163,59 +216,6 @@
       }
     },
     {
-      "tag": "#P2V9RRPJY",
-      "name": "⚡Rudy⚡",
-      "role": "admin",
-      "townHallLevel": 18,
-      "expLevel": 204,
-      "league": {
-        "id": 29000000,
-        "name": "Unranked",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leagues/72/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png",
-          "tiny": "https://api-assets.clashofclans.com/leagues/36/e--YMyIexEQQhE4imLoJcwhYn6Uy8KqlgyY3_kFV6t4.png"
-        }
-      },
-      "leagueTier": {
-        "id": 105000033,
-        "name": "Electro League 33",
-        "iconUrls": {
-          "small": "https://api-assets.clashofclans.com/leaguetiers/125/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png",
-          "large": "https://api-assets.clashofclans.com/leaguetiers/326/VFqkaQimExWtSmIf9PC8WEpj4Vd58oLjPWyZqfVb5VE.png"
-        }
-      },
-      "trophies": 0,
-      "builderBaseTrophies": 3595,
-      "clanRank": 4,
-      "previousClanRank": 4,
-      "donations": 246,
-      "donationsReceived": 228,
-      "playerHouse": {
-        "elements": [
-          {
-            "type": "ground",
-            "id": 82000002
-          },
-          {
-            "type": "walls",
-            "id": 82000052
-          },
-          {
-            "type": "roof",
-            "id": 82000023
-          },
-          {
-            "type": "decoration",
-            "id": 82000060
-          }
-        ]
-      },
-      "builderBaseLeague": {
-        "id": 44000027,
-        "name": "Steel League II"
-      }
-    },
-    {
       "tag": "#PVGRP8QVY",
       "name": "JhosselXD",
       "role": "admin",
@@ -237,11 +237,11 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 814,
+      "trophies": 825,
       "builderBaseTrophies": 4267,
       "clanRank": 5,
       "previousClanRank": 5,
-      "donations": 252,
+      "donations": 365,
       "donationsReceived": 0,
       "playerHouse": {
         "elements": [
@@ -343,7 +343,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/iX8uNhG6jBcQATWFS8a0gtidGy9O1PRYtXZZMTtUK3U.png"
         }
       },
-      "trophies": 305,
+      "trophies": 371,
       "builderBaseTrophies": 3145,
       "clanRank": 7,
       "previousClanRank": 7,
@@ -714,7 +714,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
         }
       },
-      "trophies": 268,
+      "trophies": 308,
       "builderBaseTrophies": 2430,
       "clanRank": 14,
       "previousClanRank": 14,
@@ -767,7 +767,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/g7m9aF8YoYj9b0olPsyT4eUIxyYEmkqr53wYxWmzpE4.png"
         }
       },
-      "trophies": 48,
+      "trophies": 208,
       "builderBaseTrophies": 3422,
       "clanRank": 15,
       "previousClanRank": 15,
@@ -821,7 +821,7 @@
         }
       },
       "trophies": 460,
-      "builderBaseTrophies": 3344,
+      "builderBaseTrophies": 3374,
       "clanRank": 16,
       "previousClanRank": 16,
       "donations": 56,
@@ -909,7 +909,7 @@
       "name": "-actiived-",
       "role": "admin",
       "townHallLevel": 17,
-      "expLevel": 213,
+      "expLevel": 214,
       "league": {
         "id": 29000000,
         "name": "Unranked",
@@ -1138,7 +1138,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 195,
+      "trophies": 207,
       "builderBaseTrophies": 3980,
       "clanRank": 22,
       "previousClanRank": 22,
@@ -1191,7 +1191,7 @@
           "large": "https://api-assets.clashofclans.com/leaguetiers/326/1AhObOl55grQIWnGmn1J9qMWq5pmRA3aBObfYkQEjko.png"
         }
       },
-      "trophies": 167,
+      "trophies": 207,
       "builderBaseTrophies": 2327,
       "clanRank": 23,
       "previousClanRank": 23,
@@ -1567,7 +1567,7 @@
       "clanRank": 30,
       "previousClanRank": 30,
       "donations": 112,
-      "donationsReceived": 163,
+      "donationsReceived": 276,
       "playerHouse": {
         "elements": [
           {
@@ -2093,7 +2093,7 @@
         }
       },
       "trophies": 262,
-      "builderBaseTrophies": 1983,
+      "builderBaseTrophies": 1994,
       "clanRank": 40,
       "previousClanRank": 40,
       "donations": 0,
