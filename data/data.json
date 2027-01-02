@@ -3437,18 +3437,18 @@
       "estrellas_guerra": null
     },
     {
-      "tag": "#8YY2PG88Y",
-      "nick": "Lluvia⚡",
-      "th": 17,
-      "rol": "member",
-      "rango": 11,
-      "estrellas_guerra": null
-    },
-    {
       "tag": "#QUJJ8QPVJ",
       "nick": "Daless Matias",
       "th": 17,
       "rol": "admin",
+      "rango": 11,
+      "estrellas_guerra": null
+    },
+    {
+      "tag": "#8YY2PG88Y",
+      "nick": "Lluvia⚡",
+      "th": 17,
+      "rol": "member",
       "rango": 12,
       "estrellas_guerra": null
     },
@@ -4222,7 +4222,7 @@
   "meta": {
     "clanTag": "#2VJ2LPY8",
     "clanName": "20,000 Leagues",
-    "lastUpdated": "2027-01-02 02:50 UTC",
+    "lastUpdated": "2027-01-02 10:01 UTC",
     "historyStart": "2026-09-22",
     "source": "Clash of Clans API (oficial) vía cocproxy.royaleapi.dev"
   }
