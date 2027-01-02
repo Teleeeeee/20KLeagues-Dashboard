@@ -701,6 +701,26 @@
       "rol": "Reserva"
     },
     {
+      "player": "bombamsumba",
+      "tag": "#QVJ8RLC22",
+      "th": 17,
+      "atq1m": 0,
+      "prom1m": 0,
+      "p3_1m": 0.0,
+      "pfaltas1m": 0,
+      "score1m": 60,
+      "atq2m": 0,
+      "prom2m": 0,
+      "p3_2m": 0.0,
+      "pfaltas2m": 0,
+      "score2m": 60,
+      "tendencia": null,
+      "score_final": 60.0,
+      "confianza": "Baja",
+      "rank": 36,
+      "rol": "Reserva"
+    },
+    {
       "player": "Tooff",
       "tag": "#GQ8RRJ2C8",
       "th": 15,
@@ -717,7 +737,7 @@
       "tendencia": null,
       "score_final": 60.0,
       "confianza": "Baja",
-      "rank": 36,
+      "rank": 37,
       "rol": "Reserva"
     },
     {
@@ -737,7 +757,7 @@
       "tendencia": null,
       "score_final": 60.0,
       "confianza": "Baja",
-      "rank": 37,
+      "rank": 38,
       "rol": "Reserva"
     },
     {
@@ -757,7 +777,7 @@
       "tendencia": null,
       "score_final": 60.0,
       "confianza": "Baja",
-      "rank": 38,
+      "rank": 39,
       "rol": "Reserva"
     },
     {
@@ -777,7 +797,7 @@
       "tendencia": null,
       "score_final": 57.1732,
       "confianza": "Baja",
-      "rank": 39,
+      "rank": 40,
       "rol": "Reserva"
     },
     {
@@ -797,7 +817,7 @@
       "tendencia": null,
       "score_final": 50.706,
       "confianza": "Media",
-      "rank": 40,
+      "rank": 41,
       "rol": "Reserva"
     }
   ],
@@ -2003,6 +2023,36 @@
       "def_p0s": 0.0
     },
     {
+      "tag": "#QVJ8RLC22",
+      "name": "bombamsumba",
+      "date_last_war": null,
+      "avg_th": 17,
+      "atq_count": 0,
+      "atq_avg_th_target": null,
+      "atq_avg_stars": 0,
+      "atq_3s": 0,
+      "atq_p3s": 0,
+      "atq_2s": 0,
+      "atq_p2s": 0,
+      "atq_1s": 0,
+      "atq_p1s": 0,
+      "atq_0s": 0,
+      "atq_p0s": 0,
+      "atq_miss": 0,
+      "atq_pmiss": 0,
+      "def_count": 0,
+      "def_avg_th": null,
+      "def_avg_stars": 0,
+      "def_3s": 0,
+      "def_p3s": 0,
+      "def_2s": 0,
+      "def_p2s": 0,
+      "def_1s": 0,
+      "def_p1s": 0,
+      "def_0s": 0,
+      "def_p0s": 0
+    },
+    {
       "tag": "#GQ8RRJ2C8",
       "name": "Tooff",
       "date_last_war": null,
@@ -3205,6 +3255,36 @@
       "def_p0s": 0.0
     },
     {
+      "tag": "#QVJ8RLC22",
+      "name": "bombamsumba",
+      "date_last_war": null,
+      "avg_th": 17,
+      "atq_count": 0,
+      "atq_avg_th_target": null,
+      "atq_avg_stars": 0,
+      "atq_3s": 0,
+      "atq_p3s": 0,
+      "atq_2s": 0,
+      "atq_p2s": 0,
+      "atq_1s": 0,
+      "atq_p1s": 0,
+      "atq_0s": 0,
+      "atq_p0s": 0,
+      "atq_miss": 0,
+      "atq_pmiss": 0,
+      "def_count": 0,
+      "def_avg_th": null,
+      "def_avg_stars": 0,
+      "def_3s": 0,
+      "def_p3s": 0,
+      "def_2s": 0,
+      "def_p2s": 0,
+      "def_1s": 0,
+      "def_p1s": 0,
+      "def_0s": 0,
+      "def_p0s": 0
+    },
+    {
       "tag": "#GQ8RRJ2C8",
       "name": "Tooff",
       "date_last_war": null,
@@ -3581,11 +3661,19 @@
       "estrellas_guerra": null
     },
     {
+      "tag": "#QVJ8RLC22",
+      "nick": "bombamsumba",
+      "th": 17,
+      "rol": "member",
+      "rango": 29,
+      "estrellas_guerra": null
+    },
+    {
       "tag": "#LVULGPQ9",
       "nick": "L&ST&R",
       "th": 16,
       "rol": "member",
-      "rango": 29,
+      "rango": 30,
       "estrellas_guerra": null
     },
     {
@@ -3593,7 +3681,7 @@
       "nick": "posho",
       "th": 16,
       "rol": "admin",
-      "rango": 30,
+      "rango": 31,
       "estrellas_guerra": null
     },
     {
@@ -3601,7 +3689,7 @@
       "nick": "Krys",
       "th": 16,
       "rol": "member",
-      "rango": 31,
+      "rango": 32,
       "estrellas_guerra": null
     },
     {
@@ -3609,7 +3697,7 @@
       "nick": "Ezequiel",
       "th": 15,
       "rol": "admin",
-      "rango": 32,
+      "rango": 33,
       "estrellas_guerra": null
     },
     {
@@ -3617,7 +3705,7 @@
       "nick": "Amaterasu",
       "th": 16,
       "rol": "admin",
-      "rango": 33,
+      "rango": 34,
       "estrellas_guerra": null
     },
     {
@@ -3625,7 +3713,7 @@
       "nick": "Tooff",
       "th": 15,
       "rol": "admin",
-      "rango": 34,
+      "rango": 35,
       "estrellas_guerra": null
     },
     {
@@ -3633,7 +3721,7 @@
       "nick": "blackwarrior",
       "th": 14,
       "rol": "member",
-      "rango": 35,
+      "rango": 36,
       "estrellas_guerra": null
     },
     {
@@ -3641,7 +3729,7 @@
       "nick": "andres",
       "th": 15,
       "rol": "member",
-      "rango": 36,
+      "rango": 37,
       "estrellas_guerra": null
     },
     {
@@ -3649,7 +3737,7 @@
       "nick": "Guerrero Seb.",
       "th": 13,
       "rol": "admin",
-      "rango": 37,
+      "rango": 38,
       "estrellas_guerra": null
     },
     {
@@ -3657,7 +3745,7 @@
       "nick": "FELI",
       "th": 12,
       "rol": "member",
-      "rango": 38,
+      "rango": 39,
       "estrellas_guerra": null
     },
     {
@@ -3665,7 +3753,7 @@
       "nick": "⚡️GaboRudy⚡️",
       "th": 12,
       "rol": "member",
-      "rango": 39,
+      "rango": 40,
       "estrellas_guerra": null
     },
     {
@@ -3673,7 +3761,7 @@
       "nick": "Nilopienses",
       "th": 11,
       "rol": "member",
-      "rango": 40,
+      "rango": 41,
       "estrellas_guerra": null
     }
   ],
@@ -4222,7 +4310,7 @@
   "meta": {
     "clanTag": "#2VJ2LPY8",
     "clanName": "20,000 Leagues",
-    "lastUpdated": "2027-01-02 10:01 UTC",
+    "lastUpdated": "2027-01-02 17:00 UTC",
     "historyStart": "2026-09-22",
     "source": "Clash of Clans API (oficial) vía cocproxy.royaleapi.dev"
   }
